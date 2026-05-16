@@ -1,2 +1,2 @@
 # edwardgough-co-uk-comments
-Comments for edwardgough.co.uk blog posts.
+This repository hosts the GitHub Discussions used for comments on [edwardgough.co.uk](https://edwardgough.co.uk) blog posts, powered by [Giscus](https://giscus.app).
